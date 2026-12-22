@@ -1,0 +1,4 @@
+*.json -text
+*.sig -text
+*.msi -text
+*.zip -text
