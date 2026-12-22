@@ -36,10 +36,10 @@ python3 -m http.server 8080 -d site
 1. Créer un dépôt public séparé, ex. `gh repo create focus-suite-site --public`.
 2. Pousser le contenu de `site/` sur la branche `gh-pages` de ce dépôt.
 3. Activer Pages : `gh api repos/<owner>/focus-suite-site/pages -X POST -f source[branch]=gh-pages -f source[path]=/`.
-4. Le site est servi sur `https://<owner>.github.io/focus-suite-site/`.
-5. Domaine perso plus tard : fichier `CNAME` à la racine du site.
-6. Remplacer l'endpoint de l'updater dans `src-tauri/tauri.conf.json` par l'URL réelle
-   du `latest.json` (tâche W2/W4).
+4. Le site est servi sur `https://arthurlenancker-boop.github.io/focus-suite-site/`.
+5. Domaine perso plus tard : fichier `CNAME` à la racine du site (voir `CNAME.example`).
+6. L'endpoint de l'updater dans `src-tauri/tauri.conf.json` pointe sur l'URL réelle
+   du `latest.json` : `https://arthurlenancker-boop.github.io/focus-suite-site/latest.json`.
 
 ## Audit « zéro tracker »
 

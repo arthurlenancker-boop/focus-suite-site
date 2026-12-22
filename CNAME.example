@@ -1,0 +1,27 @@
+# CNAME.example — domaine perso pour le site Focus Suite (à faire plus tard)
+#
+# GitHub Pages sert actuellement le site sur le sous-domaine gratuit :
+#   https://arthurlenancker-boop.github.io/focus-suite-site/
+#
+# Pour utiliser un domaine perso (ex. telecharger.focus-suite.fr) :
+#
+# 1. Chez le registrar du domaine, créer un enregistrement ALIAS/ANAME sur la
+#    racine (focus-suite.fr) pointant vers `arthurlenancker-boop.github.io`,
+#    et des CNAME pour `www` → `arthurlenancker-boop.github.io`.
+#    (Pour un sous-domaine comme telecharger.focus-suite.fr : CNAME
+#    telecharger → arthurlenancker-boop.github.io.)
+# 2. Copier ce fichier en `CNAME` à la racine du site, en ne gardant QUE la
+#    ligne du domaine (ex. `telecharger.focus-suite.fr`), sans le `#` :
+#
+#      telecharger.focus-suite.fr
+#
+# 3. Commit + push sur la branche `gh-pages` du dépôt focus-suite-site.
+# 4. Dans les réglages GitHub du dépôt (Settings → Pages → Custom domain),
+#    saisir le même domaine et cocher « Enforce HTTPS ».
+# 5. Vérifier : curl -sI https://<domaine>/ doit renvoyer 200, et l'URL
+#    github.io redirige vers le domaine perso.
+#
+# IMPORTANT : si le domaine perso est activé, l'endpoint de l'updater dans
+# src-tauri/tauri.conf.json doit pointer vers le domaine perso
+# (https://<domaine>/latest.json) et une nouvelle release re-signée est
+# nécessaire — ne jamais mélanger les deux URLs dans une même release.

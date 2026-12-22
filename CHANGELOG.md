@@ -2,6 +2,10 @@
 
 Toutes les versions notables de Focus Suite. Le détail technique est publié avec chaque release.
 
+## v0.1.2 — 2026-12-22
+
+- Focus Suite v0.1.2 — détail dans CHANGELOG.md.
+
 ## v0.1.1 — 2026-12-22
 
 - Focus Suite v0.1.1 — détail dans CHANGELOG.md.
