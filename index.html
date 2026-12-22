@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Suite — un seul bureau pour tes cours</title>
+  <meta name="description" content="Focus Suite : application de bureau local-first pour prendre des notes, écrire du LaTeX et annoter des PDF sans quitter une seule fenêtre. Zéro télémétrie. Windows.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#haut" aria-label="Focus Suite — retour en haut">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="21" height="21" rx="5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="13" cy="13" r="4.2" fill="#e8a33d"/>
+        </svg>
+        <span class="brand-name">Focus&nbsp;Suite</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#telecharger">Télécharger</a>
+        <a href="#mises-a-jour">Mises à jour</a>
+        <a href="#confidentialite">Confidentialité</a>
+        <a href="#changelog">Changelog</a>
+      </nav>
+      <a class="btn btn-small" href="#telecharger">Télécharger</a>
+    </div>
+  </header>
+
+  <main id="haut">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Un seul bureau<br>pour tes cours.</h1>
+          <p class="lede">
+            Notes, LaTeX, PDF annotés et devoirs Pronote — réunis dans une
+            application de bureau à fenêtre unique, pensée pour un cerveau
+            TDAH. Tes fichiers restent chez toi, en clair, dans ton dossier.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="downloads/focus-suite_latest_x64.msi">
+              Installer (Windows, MSI)
+            </a>
+            <a class="btn btn-ghost" href="downloads/focus-suite_latest_portable.zip">
+              Version portable (ZIP)
+            </a>
+          </div>
+          <p class="hero-meta">Windows 64 bits · v0.1.1 · local-first · zéro télémétrie</p>
+        </div>
+
+        <!-- Maquette de l'app, en pur HTML/CSS -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="app-window">
+            <div class="app-titlebar">
+              <span class="app-dot"></span>
+              <span class="app-file">Cours 18/12 — dérivées.md</span>
+            </div>
+            <div class="app-body">
+              <div class="app-tree">
+                <p class="tree-root">vault/</p>
+                <p class="tree-item">cours/</p>
+                <p class="tree-item tree-sub">1ere/</p>
+                <p class="tree-item tree-sub2">Maths/</p>
+                <p class="tree-item tree-sub3 active">Ch4 — dérivées.md</p>
+                <p class="tree-item tree-sub">Physique/</p>
+                <p class="tree-item">journal/</p>
+                <p class="tree-item">inbox.md</p>
+              </div>
+              <div class="app-editor">
+                <p class="ed-line ed-h">Chapitre 4 — Dérivées</p>
+                <p class="ed-line"><span class="ed-bullet">•</span> Définition : <span class="ed-math">f′(a) = lim h→0 f(a+h)−f(a) / h</span></p>
+                <p class="ed-line"><span class="ed-bullet">•</span> <span class="ed-math">fr</span> + Tab → <span class="ed-math">{\frac{█}{█}}</span></p>
+                <p class="ed-line"><span class="ed-bullet">•</span> Devoir Pronote importé → inbox de révision</p>
+                <p class="ed-line ed-dim">Ctrl+K palette · Ctrl+E focus éva</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FONCTIONNALITÉS ===================== -->
+    <section class="paper" id="fonctionnalites">
+      <div class="wrap">
+        <h2>Tout ce dont tu as besoin, rien qui te distrait</h2>
+        <p class="section-lede">
+          Pas de lanceur, pas de menus qui ouvrent d'autres applications :
+          la fenêtre est pilotée par le fichier ouvert.
+        </p>
+        <ul class="feature-list">
+          <li class="feature-row">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+              <path d="M6 8h18M6 15h18M6 22h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="24" cy="22" r="2.6" fill="currentColor"/>
+            </svg>
+            <div>
+              <h3>Notes outliner</h3>
+              <p>Des puces façon Logseq, dans des fichiers Markdown lisibles par n'importe quel éditeur. Liens <code>[[page]]</code>, capture rapide en moins d'une seconde, import de ton graphe existant.</p>
+            </div>
+          </li>
+          <li class="feature-row">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+              <path d="M5 22 L15 6 L25 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 16 h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <div>
+              <h3>LaTeX facile</h3>
+              <p>Snippets par Tab (<code>\fr</code> → <code>\frac{█}{█}</code>), mode math inline <code>Ctrl+L</code> sans backslash, preview live compilée localement, erreurs expliquées en clair. Template « copie d'évaluation » pré-rempli.</p>
+            </div>
+          </li>
+          <li class="feature-row">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+              <path d="M8 4h10l5 5v17H8z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M18 4v5h5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M12 17 l4 4 M16 17 l-4 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <div>
+              <h3>Annotation PDF</h3>
+              <p>Ouvre un PDF du vault, surligne, annote au clavier ou à la souris — les traits sont aplatis dans le fichier lui-même, en temps réel. « Exporter » ne sert à rien : le PDF est déjà à jour.</p>
+            </div>
+          </li>
+          <li class="feature-row">
+            <svg class="feature-icon" width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+              <rect x="5" y="6" width="20" height="19" rx="3" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M5 12h20" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M11 18l2.6 2.6L19 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <h3>Review — Pronote &amp; Unfocus Killer</h3>
+              <p>Les documents de cours synchronisés arrivent dans le vault, les devoirs Pronote dans l'inbox de révision avec matière et échéance. Identifiants stockés uniquement dans le trousseau de ton OS.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== TÉLÉCHARGEMENTS ===================== -->
+    <section id="telecharger">
+      <div class="wrap">
+        <h2>Télécharger Focus Suite</h2>
+        <p class="section-lede">
+          Deux formats, au choix. Les deux sont des fichiers locaux : rien n'est envoyé
+          sur un serveur, à l'installation comme à l'usage.
+        </p>
+        <div class="dl-grid">
+          <div class="dl-card">
+            <h3>Installer (Windows, MSI)</h3>
+            <p>Installation classique avec mises à jour automatiques signées (voir ci-dessous).</p>
+            <a class="btn btn-primary btn-block" href="downloads/focus-suite_latest_x64.msi" download>
+              Télécharger le MSI
+            </a>
+            <p class="dl-file">downloads/focus-suite_latest_x64.msi</p>
+          </div>
+          <div class="dl-card">
+            <h3>Version portable (ZIP)</h3>
+            <p>Aucune installation : dézippe et lance <code>focus-suite.exe</code>. Mise à jour manuelle.</p>
+            <a class="btn btn-ghost btn-block" href="downloads/focus-suite_latest_portable.zip" download>
+              Télécharger le ZIP
+            </a>
+            <p class="dl-file">downloads/focus-suite_latest_portable.zip</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AUTO-UPDATE ===================== -->
+    <section class="paper" id="mises-a-jour">
+      <div class="wrap">
+        <h2>Mises à jour automatiques, signées</h2>
+        <p class="section-lede">
+          La version installée (MSI) interroge à chaque démarrage un manifeste
+          <code>latest.json</code> publié à côté de cette page. Chaque mise à jour est
+          <strong>signée cryptographiquement</strong> (minisign) et vérifiée avant
+          téléchargement : impossible d'installer une version modifiée ou forcée.
+          L'installation ne se fait <strong>que sur ton clic</strong>, jamais silencieusement.
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <span>latest.json — schéma du manifeste</span>
+            <button class="copy-btn" id="copy-endpoint" type="button">Copier l'URL du manifeste</button>
+          </div>
+          <pre><code>{
+  "version": "0.1.0",
+  "notes": "Première version publique.",
+  "pub_date": "2026-12-22T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "… signature minisign …",
+      "url": "downloads/focus-suite_latest_x64.msi"
+    }
+  }
+}</code></pre>
+        </div>
+        <p class="fine">La version portable (ZIP) ne se met pas à jour toute seule : re-télécharge le ZIP pour passer à la version suivante.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONFIDENTIALITÉ ===================== -->
+    <section id="confidentialite">
+      <div class="wrap">
+        <h2>Confidentialité : local-first, zéro télémétrie</h2>
+        <ul class="privacy-list">
+          <li>
+            <h3>Tout reste sur ta machine</h3>
+            <p>Le vault est un dossier que tu choisis ; chaque document est un fichier Markdown en clair, lisible ailleurs. Aucun cloud, aucune collecte.</p>
+          </li>
+          <li>
+            <h3>Les secrets restent dans le trousseau de ton OS</h3>
+            <p>Identifiants Pronote et clé API de l'agent IA choisi : stockés uniquement dans le trousseau du système (Windows Credentials), jamais écrits en clair, jamais transmis ailleurs.</p>
+          </li>
+          <li>
+            <h3>L'IA est optionnelle et éteinte par défaut</h3>
+            <p>Quand tu l'actives, tes appels ne partent que vers l'API du fournisseur que tu as choisi. Ce site, lui, ne contient aucun tracker et ne fait aucune requête externe.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CHANGELOG ===================== -->
+    <section class="paper" id="changelog">
+      <div class="wrap">
+        <h2>Changelog</h2>
+        <ul class="changelog-list">
+          <li><strong>v0.1.0</strong> — première version publique : notes outliner, LaTeX facile, annotation PDF, review Pronote/Unfocus Killer.</li>
+        </ul>
+        <p><a class="text-link" href="CHANGELOG.md">Voir le changelog complet (CHANGELOG.md)</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">Focus Suite — un seul bureau pour tes cours.</p>
+      <nav class="footer-nav" aria-label="Liens de pied de page">
+        <a href="CHANGELOG.md">Changelog</a>
+        <a href="latest.json">latest.json</a>
+        <a href="README.md">Déployer ce site</a>
+      </nav>
+      <p class="footer-note">Site statique : zéro tracker, zéro script externe, aucune requête hors de ce domaine.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
